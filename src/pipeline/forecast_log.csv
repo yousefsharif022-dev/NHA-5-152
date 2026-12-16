@@ -329,3 +329,18 @@ helwan,2026-12-15,2026-12-18,3,53.2,0.65,warning,Unhealthy for Sensitive Groups
 shobra,2026-12-15,2026-12-18,3,72.9,0.942,high,Unhealthy
 new_cairo,2026-12-15,2026-12-18,3,46.8,0.249,none,Unhealthy for Sensitive Groups
 october,2026-12-15,2026-12-18,3,37.9,0.23,none,Unhealthy for Sensitive Groups
+downtown,2026-12-16,2026-12-17,1,65.9,0.444,warning,Unhealthy
+helwan,2026-12-16,2026-12-17,1,75.0,0.346,none,Unhealthy
+shobra,2026-12-16,2026-12-17,1,69.7,0.43,warning,Unhealthy
+new_cairo,2026-12-16,2026-12-17,1,48.2,0.185,none,Unhealthy for Sensitive Groups
+october,2026-12-16,2026-12-17,1,48.8,0.076,none,Unhealthy for Sensitive Groups
+downtown,2026-12-16,2026-12-18,2,69.8,0.74,warning,Unhealthy
+helwan,2026-12-16,2026-12-18,2,68.9,0.724,warning,Unhealthy
+shobra,2026-12-16,2026-12-18,2,64.3,0.71,warning,Unhealthy
+new_cairo,2026-12-16,2026-12-18,2,46.1,0.337,none,Unhealthy for Sensitive Groups
+october,2026-12-16,2026-12-18,2,42.2,0.208,none,Unhealthy for Sensitive Groups
+downtown,2026-12-16,2026-12-19,3,73.5,0.93,high,Unhealthy
+helwan,2026-12-16,2026-12-19,3,60.4,0.644,warning,Unhealthy
+shobra,2026-12-16,2026-12-19,3,72.5,0.881,high,Unhealthy
+new_cairo,2026-12-16,2026-12-19,3,44.1,0.189,none,Unhealthy for Sensitive Groups
+october,2026-12-16,2026-12-19,3,41.1,0.213,none,Unhealthy for Sensitive Groups
